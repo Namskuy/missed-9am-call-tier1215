@@ -1,6 +1,8 @@
 # Missed the 9 AM Call? Best One-Line Excuse Wins — tier-check revision
 
-[![make.fun · u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+[![competition](https://make.fun/api/competitions/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/badge)](https://make.fun/c/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+[![entries](https://make.fun/api/competitions/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/badge?type=entries)](https://make.fun/c/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+[![prize](https://make.fun/api/competitions/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/badge?type=prize)](https://make.fun/c/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
 
 Bounty: https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09
 
